@@ -24,6 +24,7 @@ export KEYTIMEOUT=1
 HISTFILE=$HOME/.zsh_history
 HISTSIZE=1000000
 SAVEHIST=1000000
+ulimit -n 65536
 
 setopt hist_ignore_dups  # ignore duplication command history list
 setopt hist_ignore_space # ignore when commands starts with space

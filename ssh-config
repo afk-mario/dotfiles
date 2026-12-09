@@ -42,5 +42,8 @@ Host medio
   user afk
   IdentityAgent ~/.1password/agent.sock
 
+Host arch
+  ForwardAgent ~/.1password/agent.sock
+
 Host *
   IdentityAgent ~/.1password/agent.sock
