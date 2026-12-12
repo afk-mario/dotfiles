@@ -97,16 +97,19 @@ check() {
   echo "   $COMMAND: $RESULT"
 }
 
+COLOR_ARGS="-x yuv420p -F scale=out_color_matrix=bt709:out_range=limited
+  -p colorspace=bt709 -p color_primaries=bt709 -p color_trc=bt709 -p color_range=tv"
+
 startRecording() {
   FILE=$1
   GEOM=$2
   OUTPUT=$3
   if [ ! -z "$OUTPUT" ]; then
-    wf-recorder -o "$OUTPUT" --file="$FILE" || die "Unable to invoke wf-recorder"
+    wf-recorder $COLOR_ARGS -o "$OUTPUT" --file="$FILE" || die "Unable to invoke wf-recorder"
   elif [ -z "$GEOM" ]; then
-    wf-recorder --file="$FILE" || die "Unable to invoke wf-recorder"
+    wf-recorder $COLOR_ARGS --file="$FILE" || die "Unable to invoke wf-recorder"
   else
-    wf-recorder -g "$GEOM" --file="$FILE" || die "Unable to invoke wf-recorder"
+    wf-recorder $COLOR_ARGS -g "$GEOM" --file="$FILE" || die "Unable to invoke wf-recorder"
   fi
 }
 
