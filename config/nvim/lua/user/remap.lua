@@ -61,3 +61,4 @@ vim.keymap.set('n', '<Left>', '<nop>')
 vim.keymap.set('n', '<Right>', '<nop>')
 
 vim.keymap.set('n', '<F5>', ':Dispatch!<CR>')
+vim.keymap.set('n', '<F6>', ':Start<CR>')
