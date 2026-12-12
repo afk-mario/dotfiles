@@ -1,13 +1,11 @@
 Host *
-     ForwardAgent no
-     ForwardX11 no
-     ForwardX11Trusted yes
-     Port 22
-     Protocol 2
-     ServerAliveInterval 60
-     ServerAliveCountMax 30
-     AddKeysToAgent yes
-     IdentityAgent ~/.1password/agent.sock
+   ForwardX11 no
+   ForwardX11Trusted yes
+   Port 22
+   Protocol 2
+   ServerAliveInterval 60
+   ServerAliveCountMax 30
+   AddKeysToAgent yes
 
 Host OsecanDev
   HostName 138.197.17.118
@@ -31,7 +29,7 @@ Host corredor
   HostName 128.199.5.84
   user deploy
   IdentityAgent ~/.1password/agent.sock
- 
+
 Host tunel
   HostName 143.198.159.103
   user root
@@ -43,7 +41,10 @@ Host medio
   IdentityAgent ~/.1password/agent.sock
 
 Host arch
-  ForwardAgent ~/.1password/agent.sock
+  user afk
+  IdentityAgent ~/.1password/agent.sock
+  ForwardAgent yes
 
 Host *
   IdentityAgent ~/.1password/agent.sock
+  ForwardAgent no
