@@ -31,9 +31,10 @@ local plugins = {
 	gh('wellle/targets.vim'),       -- Vim plugin that provides additional text objects
 	gh('AndrewRadev/splitjoin.vim'), -- Split onelinners with gS
 
-	gh('godlygeek/tabular'),        -- Align code
-	gh('vim-scripts/BufOnly.vim'),  -- Close All other buffers
-	gh('qpkorr/vim-bufkill'),       -- Keep the window layout when closing buffers
+	-- gh('godlygeek/tabular'),        -- Align code
+	gh('junegunn/vim-easy-align'), -- Align code
+	gh('vim-scripts/BufOnly.vim'), -- Close All other buffers
+	gh('qpkorr/vim-bufkill'),     -- Keep the window layout when closing buffers
 	-- gh('numToStr/Comment.nvim'),
 
 	-- VCS
