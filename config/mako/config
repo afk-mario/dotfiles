@@ -13,6 +13,13 @@ border-size=2
 border-color=#83a598
 padding=8
 
+[app-name=ntfy]
+border-color=#fabd2f
+
+[app-name=ntfy urgency=critical]
+border-color=#fb4934
+default-timeout=0
+
 [mode=dnd]
 invisible=1
 
